@@ -1,0 +1,149 @@
+{
+  "rows": 836547,
+  "flights": 394,
+  "columns": [
+    "flight",
+    "segment",
+    "t",
+    "platform",
+    "payload_level",
+    "cmd_speed",
+    "cmd_alt",
+    "speed_varies",
+    "alt_varies",
+    "v_fwd",
+    "v_right",
+    "v_up",
+    "h_rel",
+    "pitch",
+    "roll",
+    "yaw_rate",
+    "wind_speed",
+    "wind_dir",
+    "power"
+  ],
+  "missing_by_column": {
+    "flight": 0,
+    "segment": 0,
+    "t": 0,
+    "platform": 0,
+    "payload_level": 0,
+    "cmd_speed": 0,
+    "cmd_alt": 0,
+    "speed_varies": 0,
+    "alt_varies": 0,
+    "v_fwd": 0,
+    "v_right": 0,
+    "v_up": 0,
+    "h_rel": 0,
+    "pitch": 0,
+    "roll": 0,
+    "yaw_rate": 0,
+    "wind_speed": 0,
+    "wind_dir": 0,
+    "power": 0
+  },
+  "infinity_by_column": {
+    "segment": 0,
+    "t": 0,
+    "payload_level": 0,
+    "cmd_speed": 0,
+    "cmd_alt": 0,
+    "speed_varies": 0,
+    "alt_varies": 0,
+    "v_fwd": 0,
+    "v_right": 0,
+    "v_up": 0,
+    "h_rel": 0,
+    "pitch": 0,
+    "roll": 0,
+    "yaw_rate": 0,
+    "wind_speed": 0,
+    "wind_dir": 0,
+    "power": 0
+  },
+  "duplicate_keys": 0,
+  "flight_metadata_reconciled": true,
+  "flight_setting_inconsistency": {
+    "platform": [],
+    "payload_level": [],
+    "cmd_speed": [],
+    "cmd_alt": [],
+    "speed_varies": [],
+    "alt_varies": []
+  },
+  "flights_with_multiple_segments": 26,
+  "time_delta_counts": {
+    "0.2": 836092
+  },
+  "power_zero_rows": 62069,
+  "power_negative_rows": 0,
+  "platform_summary": [
+    {
+      "platform": "A",
+      "rows": 294495,
+      "flights": 95,
+      "mean_power_w": 220.13003595986348,
+      "max_power_w": 495.91
+    },
+    {
+      "platform": "B",
+      "rows": 194335,
+      "flights": 68,
+      "mean_power_w": 212.57213090796822,
+      "max_power_w": 529.31
+    },
+    {
+      "platform": "C",
+      "rows": 158437,
+      "flights": 169,
+      "mean_power_w": 402.56664314522493,
+      "max_power_w": 939.8
+    },
+    {
+      "platform": "D",
+      "rows": 189280,
+      "flights": 62,
+      "mean_power_w": 241.94243094885883,
+      "max_power_w": 474.91
+    }
+  ],
+  "feature_input_columns": [
+    "platform",
+    "payload_level",
+    "cmd_speed",
+    "cmd_alt",
+    "speed_varies",
+    "alt_varies",
+    "v_fwd",
+    "v_right",
+    "v_up",
+    "h_rel",
+    "pitch",
+    "roll",
+    "yaw_rate",
+    "wind_speed",
+    "wind_dir"
+  ],
+  "excluded_feature_columns": [
+    "flight",
+    "segment",
+    "t",
+    "power"
+  ],
+  "split_seed": 20261202,
+  "split_flights": {
+    "train": 315,
+    "validation": 79
+  },
+  "split_rows": {
+    "train": 666780,
+    "validation": 169767
+  },
+  "notes": [
+    "A/payload=2 has only two flights: one in each split; estimates for this cell are uncertain.",
+    "D/payload=2 is absent from the supplied training data.",
+    "No target-based cleaning or removal of ground rows is applied.",
+    "Validation is for model selection, not an independent final test estimate."
+  ]
+}

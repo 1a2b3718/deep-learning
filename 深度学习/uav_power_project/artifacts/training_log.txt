@@ -1,0 +1,46 @@
+{"model": "constant_mean", "flight_macro_mae_w": 149.02348136969337, "row_mae_w": 112.20411412681925, "row_rmse_w": 148.32462907849217, "row_r2": -0.10490161032071788, "mean_absolute_energy_relative_error": 0.37097594019383373, "zero_power_mae_w": 301.98312870259736, "positive_power_mae_w": 95.0462218326683}
+{"model": "constant_median", "flight_macro_mae_w": 141.4534680177923, "row_mae_w": 91.71649018949502, "row_rmse_w": 141.18651825005622, "row_r2": -0.0011139691319224099, "mean_absolute_energy_relative_error": 0.300918431350685, "zero_power_mae_w": 260.9899999999999, "positive_power_mae_w": 76.4124975110957}
+{"model": "platform_payload_median", "flight_macro_mae_w": 88.75225894694712, "row_mae_w": 63.20050763693769, "row_rmse_w": 127.48390680049397, "row_r2": 0.18377894610459888, "mean_absolute_energy_relative_error": 0.196055142531793, "zero_power_mae_w": 303.94180022733724, "positive_power_mae_w": 41.43512341753858}
+Training raw: 15 features, max 600 iterations
+0:	learn: 130.2069560	test: 131.5267151	best: 131.5267151 (0)	total: 437ms	remaining: 4m 21s
+100:	learn: 25.3381782	test: 24.7612538	best: 24.7612538 (100)	total: 24.7s	remaining: 2m 1s
+200:	learn: 22.9405038	test: 23.3586574	best: 23.3586574 (200)	total: 49.5s	remaining: 1m 38s
+300:	learn: 21.6933455	test: 22.7064172	best: 22.7015054 (299)	total: 1m 14s	remaining: 1m 14s
+400:	learn: 20.9682565	test: 22.4672371	best: 22.4662632 (399)	total: 1m 41s	remaining: 50.3s
+500:	learn: 20.3566299	test: 22.1981668	best: 22.1960994 (498)	total: 2m 6s	remaining: 25s
+599:	learn: 19.9287460	test: 22.0611839	best: 22.0611839 (599)	total: 2m 32s	remaining: 0us
+
+bestTest = 22.06118392
+bestIteration = 599
+
+{"model": "catboost_raw", "flight_macro_mae_w": 21.915782447510548, "row_mae_w": 16.603021433333698, "row_rmse_w": 30.331194480991332, "row_r2": 0.9537963705634627, "mean_absolute_energy_relative_error": 0.032995395513322194, "zero_power_mae_w": 11.268982394159753, "positive_power_mae_w": 17.08527110425503, "iterations": 600, "features": 15, "training_and_features_seconds": 153.37964670000656, "validation_prediction_seconds": 0.046581799993873574}
+Training engineered: 51 features, max 1000 iterations
+0:	learn: 129.5921099	test: 131.2227985	best: 131.2227985 (0)	total: 319ms	remaining: 5m 18s
+100:	learn: 21.9620588	test: 21.7474213	best: 21.7474213 (100)	total: 29.8s	remaining: 4m 25s
+200:	learn: 19.7801527	test: 20.4147847	best: 20.4147847 (200)	total: 1m 1s	remaining: 4m 6s
+300:	learn: 18.6631204	test: 19.9484635	best: 19.9484635 (300)	total: 1m 34s	remaining: 3m 39s
+400:	learn: 18.0245799	test: 19.8185057	best: 19.8185057 (400)	total: 2m 6s	remaining: 3m 8s
+500:	learn: 17.4594097	test: 19.6472920	best: 19.6258339 (495)	total: 2m 37s	remaining: 2m 37s
+600:	learn: 17.0076204	test: 19.5384005	best: 19.5192435 (578)	total: 3m 10s	remaining: 2m 6s
+700:	learn: 16.6781342	test: 19.4877778	best: 19.4877778 (700)	total: 3m 42s	remaining: 1m 34s
+800:	learn: 16.2933459	test: 19.3373966	best: 19.3373966 (800)	total: 4m 15s	remaining: 1m 3s
+900:	learn: 16.0129298	test: 19.2695486	best: 19.2646799 (893)	total: 4m 48s	remaining: 31.7s
+999:	learn: 15.7372568	test: 19.1793253	best: 19.1793253 (999)	total: 5m 21s	remaining: 0us
+
+bestTest = 19.17932528
+bestIteration = 999
+
+{"model": "catboost_engineered", "flight_macro_mae_w": 18.97759162544483, "row_mae_w": 15.068510115661262, "row_rmse_w": 25.666780996218925, "row_r2": 0.9669143345075879, "mean_absolute_energy_relative_error": 0.03331919198429785, "zero_power_mae_w": 13.27150981281454, "positive_power_mae_w": 15.230976643995398, "iterations": 1000, "features": 51, "training_and_features_seconds": 326.4134398000024, "validation_prediction_seconds": 0.08209809999971185}
+Full-data refit: catboost_engineered at 1000 iterations
+0:	learn: 131.5070013	total: 361ms	remaining: 6m
+100:	learn: 22.7289111	total: 35.7s	remaining: 5m 17s
+200:	learn: 20.0264898	total: 1m 11s	remaining: 4m 43s
+300:	learn: 19.0220723	total: 1m 47s	remaining: 4m 10s
+400:	learn: 18.2325397	total: 2m 23s	remaining: 3m 35s
+500:	learn: 17.7004779	total: 2m 59s	remaining: 2m 58s
+600:	learn: 17.2389641	total: 3m 36s	remaining: 2m 23s
+700:	learn: 16.8318368	total: 4m 12s	remaining: 1m 47s
+800:	learn: 16.5292488	total: 4m 49s	remaining: 1m 11s
+900:	learn: 16.2582839	total: 5m 26s	remaining: 35.9s
+999:	learn: 16.0885111	total: 6m 2s	remaining: 0us
+COMPLETED {"model": "catboost_engineered", "flight_macro_mae_w": 18.97759162544483, "row_mae_w": 15.068510115661262, "row_rmse_w": 25.666780996218925, "row_r2": 0.9669143345075879, "mean_absolute_energy_relative_error": 0.03331919198429785, "zero_power_mae_w": 13.27150981281454, "positive_power_mae_w": 15.230976643995398, "iterations": 1000, "features": 51, "training_and_features_seconds": 326.4134398000024, "validation_prediction_seconds": 0.08209809999971185}

@@ -1,0 +1,12 @@
+{
+  "absolute_error_percentiles_w": {
+    "50": 10.168305794633596,
+    "90": 31.0891859946286,
+    "95": 47.34675429256851,
+    "99": 99.96063018743082
+  },
+  "mean_signed_error_w": 0.6154250489112905,
+  "prediction_rows": 169767,
+  "validation_flights": 79,
+  "saved_prediction_metric_recalculation_passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "flights_checked": [
+    "F0022",
+    "F0028",
+    "F0036"
+  ],
+  "rows_checked": 2711,
+  "target_column_removed": true,
+  "batch_vs_separate_flights_match": true,
+  "shuffled_input_alignment_match": true,
+  "finite_nonnegative_predictions": true,
+  "minimum_prediction_w": 0.0,
+  "maximum_prediction_w": 842.073027154973
+}
