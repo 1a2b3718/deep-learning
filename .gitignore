@@ -14,3 +14,5 @@ __pycache__/
 # Unpacked training data and temporary CatBoost output
 catboost_info/
 深度学习/期末考核数据集/
+.work/
+**/output/DL期末考核_提交材料/

@@ -1,0 +1,9 @@
+{
+  "flight_macro_mae_w": 18.374710898341785,
+  "row_mae_w": 14.407395066567231,
+  "row_rmse_w": 24.661029726922575,
+  "row_r2": 0.9694564524318081,
+  "mean_absolute_energy_relative_error": 0.03151319122604663,
+  "zero_power_mae_w": 9.174209104427902,
+  "positive_power_mae_w": 14.880526625893545
+}

@@ -1,4 +1,4 @@
-"""Small Python interface for task 3/4 integration; not a submission CLI."""
+"""Shared CatBoost loading and CPU inference used by the submission CLI."""
 import json
 from pathlib import Path
 

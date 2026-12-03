@@ -1,0 +1,8 @@
+{
+  "type": "blend",
+  "neural_weight": 0.5,
+  "flight_macro_mae_w": 18.37471090946277,
+  "selected_neural_model": "mlp_256_128_64",
+  "validation_flights": 79,
+  "note": "Selected on fixed validation flights; no independent test score."
+}

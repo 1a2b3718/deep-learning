@@ -6,5 +6,7 @@
 *.txt text eol=lf
 *.png binary
 *.cbm binary
+*.pt binary
+*.pdf binary
 *.zip binary
 *.pptx binary

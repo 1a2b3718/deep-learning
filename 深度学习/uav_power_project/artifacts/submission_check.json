@@ -1,0 +1,106 @@
+{
+  "project": {
+    "label": "project",
+    "flights": [
+      "F0022",
+      "F0037",
+      "F0051",
+      "F0065",
+      "F0041"
+    ],
+    "rows": 13151,
+    "cpu_only": true,
+    "no_target_input": true,
+    "shuffled_input": true,
+    "non_script_working_directory": true,
+    "exact_key_coverage": true,
+    "finite_nonnegative_predictions": true,
+    "output_inside_submission_rejected": true,
+    "empty_input_rejected": true,
+    "seconds": 15.460550399991916,
+    "refit_training_rows_mae_not_validation": 10.227046259321488,
+    "prediction_summary": {
+      "rows": 13151,
+      "flights": 5,
+      "model": "blend"
+    }
+  },
+  "clean_package": {
+    "label": "clean_package",
+    "flights": [
+      "F0022",
+      "F0037",
+      "F0051",
+      "F0065",
+      "F0041"
+    ],
+    "rows": 13151,
+    "cpu_only": true,
+    "no_target_input": true,
+    "shuffled_input": true,
+    "non_script_working_directory": true,
+    "exact_key_coverage": true,
+    "finite_nonnegative_predictions": true,
+    "output_inside_submission_rejected": true,
+    "empty_input_rejected": true,
+    "seconds": 11.279030400008196,
+    "refit_training_rows_mae_not_validation": 10.227046259321488,
+    "prediction_summary": {
+      "rows": 13151,
+      "flights": 5,
+      "model": "blend"
+    }
+  },
+  "clean_project": {
+    "label": "clean_project",
+    "flights": [
+      "F0022",
+      "F0037",
+      "F0051",
+      "F0065",
+      "F0041"
+    ],
+    "rows": 13151,
+    "cpu_only": true,
+    "no_target_input": true,
+    "shuffled_input": true,
+    "non_script_working_directory": true,
+    "exact_key_coverage": true,
+    "finite_nonnegative_predictions": true,
+    "output_inside_submission_rejected": true,
+    "empty_input_rejected": true,
+    "seconds": 12.874962100002449,
+    "refit_training_rows_mae_not_validation": 10.227046259321488,
+    "prediction_summary": {
+      "rows": 13151,
+      "flights": 5,
+      "model": "blend"
+    }
+  },
+  "extracted_zip": {
+    "label": "extracted_zip",
+    "flights": [
+      "F0022",
+      "F0037",
+      "F0051",
+      "F0065",
+      "F0041"
+    ],
+    "rows": 13151,
+    "cpu_only": true,
+    "no_target_input": true,
+    "shuffled_input": true,
+    "non_script_working_directory": true,
+    "exact_key_coverage": true,
+    "finite_nonnegative_predictions": true,
+    "output_inside_submission_rejected": true,
+    "empty_input_rejected": true,
+    "seconds": 13.268558499985375,
+    "refit_training_rows_mae_not_validation": 10.227046259321488,
+    "prediction_summary": {
+      "rows": 13151,
+      "flights": 5,
+      "model": "blend"
+    }
+  }
+}

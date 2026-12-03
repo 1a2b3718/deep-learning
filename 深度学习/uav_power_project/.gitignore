@@ -1,3 +1,5 @@
 .venv/
 __pycache__/
 *.pyc
+.work/
+output/DL期末考核_提交材料/

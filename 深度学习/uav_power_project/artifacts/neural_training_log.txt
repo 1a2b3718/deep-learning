@@ -1,0 +1,94 @@
+CONFIG {"name": "mlp_128_64", "hidden": [128, 64], "lr": 0.001, "batch_size": 4096, "seed": 20261203}
+{"epoch": 1, "weighted_train_mae_w": 66.98237730218484, "validation_flight_macro_mae_w": 27.63451042012295}
+{"epoch": 2, "weighted_train_mae_w": 25.7837686438506, "validation_flight_macro_mae_w": 24.047126122102526}
+{"epoch": 3, "weighted_train_mae_w": 23.34228905458042, "validation_flight_macro_mae_w": 23.484949326915725}
+{"epoch": 4, "weighted_train_mae_w": 22.103989208826956, "validation_flight_macro_mae_w": 22.571845486903015}
+{"epoch": 5, "weighted_train_mae_w": 21.099155399508216, "validation_flight_macro_mae_w": 22.082038409765328}
+{"epoch": 6, "weighted_train_mae_w": 20.656916634137332, "validation_flight_macro_mae_w": 21.67263636613477}
+{"epoch": 7, "weighted_train_mae_w": 20.138788411177046, "validation_flight_macro_mae_w": 21.349025764360434}
+{"epoch": 8, "weighted_train_mae_w": 19.647057441499932, "validation_flight_macro_mae_w": 21.254428301893267}
+{"epoch": 9, "weighted_train_mae_w": 19.398053682355677, "validation_flight_macro_mae_w": 21.034030646818753}
+{"epoch": 10, "weighted_train_mae_w": 19.017270112578302, "validation_flight_macro_mae_w": 20.892693524361736}
+{"epoch": 11, "weighted_train_mae_w": 18.91983864955154, "validation_flight_macro_mae_w": 21.306094264187504}
+{"epoch": 12, "weighted_train_mae_w": 18.611720573087684, "validation_flight_macro_mae_w": 21.00367892568053}
+{"epoch": 13, "weighted_train_mae_w": 18.504368029471124, "validation_flight_macro_mae_w": 20.226539473004618}
+{"epoch": 14, "weighted_train_mae_w": 18.341899842994643, "validation_flight_macro_mae_w": 20.53788587151584}
+{"epoch": 15, "weighted_train_mae_w": 18.051527275566492, "validation_flight_macro_mae_w": 20.232202936843223}
+{"epoch": 16, "weighted_train_mae_w": 18.207251157105095, "validation_flight_macro_mae_w": 21.588970069789305}
+{"epoch": 17, "weighted_train_mae_w": 17.88815417375845, "validation_flight_macro_mae_w": 20.728979151200047}
+{"epoch": 18, "weighted_train_mae_w": 17.85754144490087, "validation_flight_macro_mae_w": 21.076265263634866}
+{"epoch": 19, "weighted_train_mae_w": 17.75039462516302, "validation_flight_macro_mae_w": 20.703390128010195}
+{"epoch": 20, "weighted_train_mae_w": 17.521387047721728, "validation_flight_macro_mae_w": 20.121749853327007}
+{"epoch": 21, "weighted_train_mae_w": 17.59739854145005, "validation_flight_macro_mae_w": 21.012877603822417}
+{"epoch": 22, "weighted_train_mae_w": 17.486141742859363, "validation_flight_macro_mae_w": 20.63436685717441}
+{"epoch": 23, "weighted_train_mae_w": 17.31409489207421, "validation_flight_macro_mae_w": 20.157752184005663}
+{"epoch": 24, "weighted_train_mae_w": 17.21012750905167, "validation_flight_macro_mae_w": 20.49213598685041}
+{"epoch": 25, "weighted_train_mae_w": 17.19246108944754, "validation_flight_macro_mae_w": 21.249947991817244}
+{"epoch": 26, "weighted_train_mae_w": 17.29768354228809, "validation_flight_macro_mae_w": 19.778530769038944}
+{"epoch": 27, "weighted_train_mae_w": 17.230179269759464, "validation_flight_macro_mae_w": 19.79164628811295}
+{"epoch": 28, "weighted_train_mae_w": 17.10692028381372, "validation_flight_macro_mae_w": 20.534195194902633}
+{"epoch": 29, "weighted_train_mae_w": 16.885803720281018, "validation_flight_macro_mae_w": 19.80374218622263}
+{"epoch": 30, "weighted_train_mae_w": 17.08161316991716, "validation_flight_macro_mae_w": 19.956697335740532}
+{"epoch": 31, "weighted_train_mae_w": 16.868753005776206, "validation_flight_macro_mae_w": 20.49737829246615}
+{"epoch": 32, "weighted_train_mae_w": 16.943794378351587, "validation_flight_macro_mae_w": 19.637252527743765}
+{"epoch": 33, "weighted_train_mae_w": 16.797515629011087, "validation_flight_macro_mae_w": 19.59318697254846}
+{"epoch": 34, "weighted_train_mae_w": 16.896421756043267, "validation_flight_macro_mae_w": 19.61824667348618}
+{"epoch": 35, "weighted_train_mae_w": 16.84925126393039, "validation_flight_macro_mae_w": 20.092941300067007}
+{"epoch": 36, "weighted_train_mae_w": 16.583453670451142, "validation_flight_macro_mae_w": 19.537249376194655}
+{"epoch": 37, "weighted_train_mae_w": 16.72892015384778, "validation_flight_macro_mae_w": 20.198346568478403}
+{"epoch": 38, "weighted_train_mae_w": 16.54039032761305, "validation_flight_macro_mae_w": 19.4632287497085}
+{"epoch": 39, "weighted_train_mae_w": 16.710934225276404, "validation_flight_macro_mae_w": 19.99186522904249}
+{"epoch": 40, "weighted_train_mae_w": 16.56550565153068, "validation_flight_macro_mae_w": 19.77551591598566}
+SCORE {"model": "mlp_128_64", "flight_macro_mae_w": 19.463228749708495, "row_mae_w": 15.472649565993443, "row_rmse_w": 27.928132914039054, "row_r2": 0.9608275378146643, "mean_absolute_energy_relative_error": 0.03462538806664017, "zero_power_mae_w": 7.86303142986241, "positive_power_mae_w": 16.16063400237179, "best_epoch": 38, "seconds": 116.25666959999944}
+CONFIG {"name": "mlp_256_128_64", "hidden": [256, 128, 64], "lr": 0.0005, "batch_size": 4096, "seed": 20261203}
+{"epoch": 1, "weighted_train_mae_w": 69.84874363522349, "validation_flight_macro_mae_w": 25.890493926940184}
+{"epoch": 2, "weighted_train_mae_w": 25.0925986020671, "validation_flight_macro_mae_w": 23.6383239973912}
+{"epoch": 3, "weighted_train_mae_w": 22.317910967063682, "validation_flight_macro_mae_w": 22.45905122683897}
+{"epoch": 4, "weighted_train_mae_w": 20.9802054080495, "validation_flight_macro_mae_w": 21.77919736116551}
+{"epoch": 5, "weighted_train_mae_w": 19.709864419993174, "validation_flight_macro_mae_w": 21.50418287149512}
+{"epoch": 6, "weighted_train_mae_w": 19.087244614168988, "validation_flight_macro_mae_w": 20.802051426133666}
+{"epoch": 7, "weighted_train_mae_w": 18.51030310595281, "validation_flight_macro_mae_w": 20.61993974019173}
+{"epoch": 8, "weighted_train_mae_w": 18.165534152550872, "validation_flight_macro_mae_w": 20.92508271543525}
+{"epoch": 9, "weighted_train_mae_w": 17.83201573202218, "validation_flight_macro_mae_w": 20.665675338086043}
+{"epoch": 10, "weighted_train_mae_w": 17.46106053375108, "validation_flight_macro_mae_w": 20.242271374086762}
+{"epoch": 11, "weighted_train_mae_w": 17.298563922568786, "validation_flight_macro_mae_w": 20.273361886216044}
+{"epoch": 12, "weighted_train_mae_w": 17.004141080539586, "validation_flight_macro_mae_w": 20.170680478480083}
+{"epoch": 13, "weighted_train_mae_w": 16.912577447848435, "validation_flight_macro_mae_w": 20.37742095164007}
+{"epoch": 14, "weighted_train_mae_w": 16.68706065460317, "validation_flight_macro_mae_w": 19.982800829884056}
+{"epoch": 15, "weighted_train_mae_w": 16.630339437657724, "validation_flight_macro_mae_w": 20.318317952888354}
+{"epoch": 16, "weighted_train_mae_w": 16.44016338397824, "validation_flight_macro_mae_w": 20.04812939674836}
+{"epoch": 17, "weighted_train_mae_w": 16.26509143921378, "validation_flight_macro_mae_w": 20.029984970074498}
+{"epoch": 18, "weighted_train_mae_w": 16.145322227435386, "validation_flight_macro_mae_w": 19.947932319674777}
+{"epoch": 19, "weighted_train_mae_w": 16.058137287478534, "validation_flight_macro_mae_w": 20.05968311216992}
+{"epoch": 20, "weighted_train_mae_w": 15.918474441179168, "validation_flight_macro_mae_w": 20.026356976547916}
+{"epoch": 21, "weighted_train_mae_w": 15.91253337824011, "validation_flight_macro_mae_w": 20.126844031955113}
+{"epoch": 22, "weighted_train_mae_w": 15.822297955523686, "validation_flight_macro_mae_w": 20.06862535678476}
+{"epoch": 23, "weighted_train_mae_w": 15.648036105073047, "validation_flight_macro_mae_w": 20.136575984587004}
+{"epoch": 24, "weighted_train_mae_w": 15.566175551457343, "validation_flight_macro_mae_w": 20.127930590374433}
+{"epoch": 25, "weighted_train_mae_w": 15.538769021930642, "validation_flight_macro_mae_w": 19.718530177959178}
+{"epoch": 26, "weighted_train_mae_w": 15.366372413390893, "validation_flight_macro_mae_w": 19.724737585658357}
+{"epoch": 27, "weighted_train_mae_w": 15.378335692631419, "validation_flight_macro_mae_w": 20.430057939714914}
+{"epoch": 28, "weighted_train_mae_w": 15.291329552536391, "validation_flight_macro_mae_w": 19.49682026953489}
+{"epoch": 29, "weighted_train_mae_w": 15.26380493276208, "validation_flight_macro_mae_w": 19.69885836983023}
+{"epoch": 30, "weighted_train_mae_w": 15.135318809357768, "validation_flight_macro_mae_w": 19.96682834193004}
+{"epoch": 31, "weighted_train_mae_w": 15.160626378314314, "validation_flight_macro_mae_w": 20.693830083623318}
+{"epoch": 32, "weighted_train_mae_w": 15.08996348412741, "validation_flight_macro_mae_w": 19.952691618197267}
+{"epoch": 33, "weighted_train_mae_w": 14.953105034795897, "validation_flight_macro_mae_w": 19.369210662429513}
+{"epoch": 34, "weighted_train_mae_w": 15.004404877217532, "validation_flight_macro_mae_w": 19.298241165809173}
+{"epoch": 35, "weighted_train_mae_w": 14.88423254463242, "validation_flight_macro_mae_w": 19.568405772801103}
+{"epoch": 36, "weighted_train_mae_w": 14.854693191066822, "validation_flight_macro_mae_w": 20.237854414429854}
+{"epoch": 37, "weighted_train_mae_w": 14.786645832604716, "validation_flight_macro_mae_w": 20.30077981180549}
+{"epoch": 38, "weighted_train_mae_w": 14.744570049522034, "validation_flight_macro_mae_w": 20.04720769841493}
+{"epoch": 39, "weighted_train_mae_w": 14.834910497983838, "validation_flight_macro_mae_w": 19.540372933685852}
+{"epoch": 40, "weighted_train_mae_w": 14.68576291256061, "validation_flight_macro_mae_w": 20.4103317494959}
+SCORE {"model": "mlp_256_128_64", "flight_macro_mae_w": 19.298241165809177, "row_mae_w": 15.202037910034303, "row_rmse_w": 27.558263660269287, "row_r2": 0.961858236725871, "mean_absolute_energy_relative_error": 0.03333604934515745, "zero_power_mae_w": 5.076908397507086, "positive_power_mae_w": 16.117449353331175, "best_epoch": 34, "seconds": 232.7370398999774}
+REFIT mlp_256_128_64 34
+refit {"epoch": 1, "weighted_train_mae_w": 61.00737276054141}
+refit {"epoch": 5, "weighted_train_mae_w": 19.184026650678856}
+refit {"epoch": 10, "weighted_train_mae_w": 17.39792113673947}
+refit {"epoch": 15, "weighted_train_mae_w": 16.500931139333012}
+refit {"epoch": 20, "weighted_train_mae_w": 15.976128854917382}
+refit {"epoch": 25, "weighted_train_mae_w": 15.495400611770485}
+refit {"epoch": 30, "weighted_train_mae_w": 15.191241738294815}
+refit {"epoch": 34, "weighted_train_mae_w": 14.921280191088101}
+COMPLETED {"type": "blend", "neural_weight": 0.5, "flight_macro_mae_w": 18.37471090946277, "selected_neural_model": "mlp_256_128_64", "validation_flights": 79, "note": "Selected on fixed validation flights; no independent test score."}
